@@ -11,6 +11,8 @@ Several bug fixes fail to compile, due to a missing header include: https://gith
 Requires `autoreconf -i` to be called prior to `./configure` and `make`.
 
 ```
+sudo apt-get install -y autoreconf
+sudo apt-get install -y libtool
 sudo apt-get install -y flex
 sudo apt-get install -y bison
 ```
