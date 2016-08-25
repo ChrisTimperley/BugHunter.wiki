@@ -21,6 +21,6 @@ sudo apt-get install -y bison
 
 ```
 # requires libsodium
-sudo add-apt-repository -y ppa:chris-lea/libsodium;
-sudo apt-get update && sudo apt-get install -y libsodium-dev;
+sudo add-apt-repository -y ppa:chris-lea/libsodium
+sudo apt-get update && sudo apt-get install -y libsodium-dev
 ```
