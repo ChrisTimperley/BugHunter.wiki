@@ -23,4 +23,6 @@ sudo apt-get install -y bison
 sudo add-apt-repository -y ppa:chris-lea/libsodium
 sudo apt-get update && sudo apt-get install -y libsodium-dev
 sudo apt-get install -y libopus-dev
+sudo apt-get install -y check
+sudo apt-get install -y libvpx-dev
 ```
