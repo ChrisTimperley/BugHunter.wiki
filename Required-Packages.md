@@ -16,3 +16,13 @@ sudo apt-get install -y libtool
 sudo apt-get install -y flex
 sudo apt-get install -y bison
 ```
+
+## Toxcore
+
+```
+# requires libsodium - https://gist.github.com/jonathanpmartins/2510f38abee1e65c6d92
+sudo add-apt-repository -y ppa:chris-lea/libsodium;
+sudo echo "deb http://ppa.launchpad.net/chris-lea/libsodium/ubuntu trusty main" >> /etc/apt/sources.list;
+sudo echo "deb-src http://ppa.launchpad.net/chris-lea/libsodium/ubuntu trusty main" >> /etc/apt/sources.list;
+sudo apt-get update && sudo apt-get install -y libsodium-dev;
+```
