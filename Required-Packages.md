@@ -6,3 +6,11 @@ sudo apt-get install -y libjemalloc-dev
 ```
 
 Several bug fixes fail to compile, due to a missing header include: https://github.com/antirez/redis/issues/336.
+
+## JQ
+Requires `autoreconf -i` to be called prior to `./configure` and `make`.
+
+```
+sudo apt-get install -y flex
+sudo apt-get install -y bison
+```
