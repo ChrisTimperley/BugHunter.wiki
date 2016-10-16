@@ -55,3 +55,5 @@ To avoid any unintended side-effects, to protect the host (from potential securi
 ## Parsing & Differencing
 
 To generate its abstract syntax trees and differences, BugHunter makes use of a Python interface to the well-known [GumTree](https://github.com/GumTreeDiff/gumtree) source code differencing tool, [pyCgum](https://github.com/ChrisTimperley/PythonCGum). The requirements of pyCgum, together with details of its interface can be found at its GitHub repository page.
+
+To speed up successive analyses of a particular source code file, BugHunter optionally caches a JSON dump of its ASTs to disk. This option is enabled by default.
