@@ -32,4 +32,4 @@ The source code of BugHunter is split across a small number of simple, well-defi
 
 ## Implementation Details
 
-The default **Storage** class, **ZippedStorage** maintains a zip archive.
+The default **Storage** class, **ZippedStorage** stores its files in a zip archive, and uses SHA-2 to compact file paths.
