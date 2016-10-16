@@ -2,7 +2,7 @@ Welcome to the BugHunter wiki!
 
 Provides a small, but mighty high-performance interface for mining source code changes for C programs from Git repositories. Allows source code evolution tools to be easily built on top, without having the need to worry about bug identification, AST generation, differencing, and file storage.
 
-# Internal Architectural Overview
+# Internal Architecture
 
 The source code of BugHunter is split across a small number of simple, well-defined classes, each residing within its own module.
 
