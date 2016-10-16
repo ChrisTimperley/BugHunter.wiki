@@ -7,6 +7,13 @@ Welcome to the BugHunter wiki!
   ```
   fx.difference("some_file.c") -> cgum.AnnotatedDifference
   fx.modified_files() -> ["some_file.c", "another_file.c"]
+  fx.before() -> FixVersion
+  fx.after() -> FixVersion
   ```
+* **FixVersion** objects are designed to provide information about, and access to a particular version (i.e. fixed or faulty) of a given bug fix.
+
+  ```
+  fv.ast() -> cgum.RootNode
+  ``` 
 * **Storage** acts an interface to fix artefacts, overseeing access to on-disk abstract syntax tree dumps, source code,  and AST difference files. Hides the details of where files reside from the user, allowing various optimisations.
 * Each **Repository** instances provides access to the files and version control history for a particular source code project. Allows historical versions of files to be fetched without revealing its operations to the user.
