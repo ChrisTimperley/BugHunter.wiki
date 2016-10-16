@@ -1,6 +1,6 @@
 Welcome to the BugHunter wiki!
 
-Provides a small, but mighty interface for mining source code changes for C programs from Git repositories. Analysis tools can be easily built on top.
+Provides a small, but mighty high-performance interface for mining source code changes for C programs from Git repositories. Analysis tools can be easily built on top.
 
 # Architectural Overview
 
