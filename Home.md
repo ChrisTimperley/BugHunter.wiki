@@ -24,3 +24,8 @@ The source code of BugHunter is split across a small number of simple, well-defi
 * **Storage** acts an interface to fix artefacts, overseeing access to on-disk abstract syntax tree dumps, source code,  and AST difference files. Hides the details of where files reside from the user, allowing various optimisations.
 
 * A single **Preprocessor** object is used to fetch, and if necessary, to generate the pre-processed form of a given source code file for a particular bug fix version. Behind the scenes, the object communicates with the Storage class to retrieve and save the pre-processed source code files.
+
+  ```
+  pp = Preprocessor(storage, threads=8)
+  pp.preprocess(version) -> saved to storage
+  ```
