@@ -29,3 +29,7 @@ The source code of BugHunter is split across a small number of simple, well-defi
   pp = Preprocessor(storage, threads=8)
   pp.preprocess(version) -> saved to storage
   ```
+
+## Implementation Details
+
+The default **Storage** class, **ZippedStorage** maintains a zip archive.
