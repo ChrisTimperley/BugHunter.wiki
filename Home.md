@@ -2,6 +2,8 @@ Welcome to the BugHunter wiki!
 
 Provides a small, but mighty high-performance interface for mining source code changes for C programs from Git repositories. Allows source code evolution tools to be easily built on top, without having the need to worry about bug identification, AST generation, differencing, and file storage.
 
+Environmental variable `BUGHUNTER_ROOT` used to specify root directory used to contain artefacts, and to temporarily hold Git repositories. 
+
 # Internal Architecture
 
 The source code of BugHunter is split across a small number of simple, well-defined classes, each residing within its own module.
@@ -47,5 +49,5 @@ To avoid any unintended side-effects, to protect the host (from potential securi
 2. The invoked executable fires up a Docker instance using the specified image, if provided, or the base image if not. The image is constructed prior to the request, if necessary. Once the image has been constructed, a new container is generated for the request, and the (hidden) repository directory is mounted as a shared volume.
 
    ```
-
+   
    ```
