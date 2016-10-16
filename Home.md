@@ -30,11 +30,11 @@ The source code of BugHunter is split across a small number of simple, well-defi
   pp.preprocess(version) -> saved to storage
   ```
 
-## Implementation Details
+# Implementation Details
 
-### Storage
+## Storage
 The default **Storage** class, **ZippedStorage** stores its files in a zip archive, and uses SHA-2 to compact file paths.
 
-### Preprocessing
+## Preprocessing
 
 To avoid any unintended side-effects, to protect the host (from potential security vulnerabilities in the compilation phase of a given project), and to ensure consistency between hosts, [Docker](https://www.docker.com/) is used to pre-process source code files.
