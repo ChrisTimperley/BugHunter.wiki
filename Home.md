@@ -19,4 +19,4 @@ Welcome to the BugHunter wiki!
   ``` 
 * **Storage** acts an interface to fix artefacts, overseeing access to on-disk abstract syntax tree dumps, source code,  and AST difference files. Hides the details of where files reside from the user, allowing various optimisations.
 
-* **Preprocessor*
+* A **Preprocessor** object is used to fetch, and if necessary, to generate the pre-processed form of a given source code file for a particular bug fix version.
