@@ -2,7 +2,7 @@ Welcome to the BugHunter wiki!
 
 Provides a small, but mighty high-performance interface for mining source code changes for C programs from Git repositories. Allows source code evolution tools to be easily built on top, without having the need to worry about bug identification, AST generation, differencing, and file storage.
 
-Environmental variable `BUGHUNTER_ROOT` used to specify root directory used to contain artefacts, and to temporarily hold Git repositories. 
+Environmental variable `BUGHUNTER_ROOT` used to specify root directory used to contain artefacts, and to temporarily hold version-control repositories. 
 
 # Internal Architecture
 
