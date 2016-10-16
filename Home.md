@@ -53,3 +53,5 @@ To avoid any unintended side-effects, to protect the host (from potential securi
    ```
 
 ## Parsing & Differencing
+
+To generate its abstract syntax trees and differences, BugHunter makes use of a Python interface to the well-known [GumTree](https://github.com/GumTreeDiff/gumtree) source code differencing tool, [pyCgum](https://github.com/ChrisTimperley/PythonCGum). 
