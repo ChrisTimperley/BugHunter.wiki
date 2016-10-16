@@ -42,6 +42,6 @@ To avoid any unintended side-effects, to protect the host (from potential securi
 1. BugHunter invokes the `preprocess` executable within its `lib` directory, passing along the name of the repository and the short-form of a commit SHA (for a particular bug fix version).
 
    ```
-   lib/preprocess https://github.com/php/php-src f8c2089
+   lib/preprocess https://github.com/php/php-src f8c2089 [docker-file-location]
    ```
-2. 
+2. The invoked executable fires up a Docker instance using the specified image, if provided, or the base image if not.
