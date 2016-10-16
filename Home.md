@@ -37,4 +37,7 @@ The default **Storage** class, **ZippedStorage** stores its files in a zip archi
 
 ## Preprocessing
 
-To avoid any unintended side-effects, to protect the host (from potential security vulnerabilities in the compilation phase of a given project), and to ensure consistency between hosts, [Docker](https://www.docker.com/) is used to pre-process source code files. BugHunter communicates to a Docker instance using the `preprocess.sh` script within its `lib` directory.
+To avoid any unintended side-effects, to protect the host (from potential security vulnerabilities in the compilation phase of a given project), and to ensure consistency between hosts, [Docker](https://www.docker.com/) is used to pre-process source code files.
+
+1. BugHunter communicates to a Docker instance using the `preprocess.sh` script within its `lib` directory, passing along the name of the repository and the commit ID (for a particular bug fix version).
+2. 
