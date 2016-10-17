@@ -35,7 +35,7 @@ The source code of BugHunter is split across a small number of simple, well-defi
 # Implementation Details
 
 ## Storage
-The default **Storage** class, **ZippedStorage** stores its files in a zip archive, and uses SHA-2 to compact file paths. This storage class saves its contents to disk at `$BUGHUNTER_ROOT/storage`.
+The default **Storage** class, **ZippedStorage** stores its files in a zip archive, and uses SHA-1 to compact file paths. This storage class saves its contents to disk at `$BUGHUNTER_ROOT/storage`.
 
 Disk space and file structure optimised for read-heavy usage.
 
