@@ -43,10 +43,10 @@ Disk space and file structure optimised for read-heavy usage.
 
 To avoid any unintended side-effects, to protect the host (from potential security vulnerabilities in the compilation phase of a given project), and to ensure consistency between hosts, [Docker](https://www.docker.com/) is used to pre-process source code files, via the **DockerPreprocessor** class.
 
-1. BugHunter invokes the `preprocess` executable within its `lib` directory, passing along the name of the repository and the short-form of a commit SHA (for a particular bug fix version).
+1. BugHunter invokes the `preprocess` executable within its `lib` directory, passing along the location of the repository on disk, together with the path to the Dockerfile that should be used when compiling.
 
    ```
-   lib/preprocess https://github.com/php/php-src f8c2089 [docker-file-location]
+   lib/preprocess /home/chris/bughunter/... [docker-file-location]
    ```
 2. The invoked executable fires up a Docker instance using the specified image, if provided, or the base image if not. The image is constructed prior to the request, if necessary. Once the image has been constructed, a new container is generated for the request, and the (hidden) repository directory is mounted as a shared volume.
 
