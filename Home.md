@@ -51,10 +51,11 @@ To avoid any unintended side-effects, to protect the host (from potential securi
 2. The invoked executable fires up a Docker instance using the specified image, if provided, or the base image if not. The image is constructed prior to the request, if necessary. Once the image has been constructed, a new container is generated for the request, and the (hidden) repository directory is mounted as a shared volume.
 
    ```
-   docker --rm -v <BUGHUNTER_SRC>/docker:/bughunter \
-               -v <REPOSITORY>:/repository \
-               <DOCKER-IMAGE> \
-               /bin/bash /bughunter/preprocessor.sh <USER_ID>
+   docker --rm
+          -v <BUGHUNTER_SRC>/docker:/bughunter \
+          -v <REPOSITORY>:/repository \
+          <DOCKER-IMAGE> \
+          /bin/bash /bughunter/preprocessor.sh <USER_ID>
    ```
 
 ## Parsing & Differencing
